@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Banner" />
+  <a href="https://thisisishara.github.io/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/banner.png" alt="Banner" />
+  </a>
 </p>
 
 <h3 align="center">Hi, I'm Ishara 👋🏽</h3>
